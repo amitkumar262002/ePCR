@@ -18,30 +18,20 @@ Demo-ready Electronic Patient Care Record system for contracted transport provid
 - QA dashboard for system-level operational and clinical metrics
 - JWT authentication and authorization
 - Responsive mobile-friendly UI
-- Seeded demo data and users
 
-## Folder Structure
-
+## Project Structure
 ```text
-.
 +-- backend
-¦   +-- src/main/java/com/epcr/api
-¦   ¦   +-- config
-¦   ¦   +-- controller
-¦   ¦   +-- dto
-¦   ¦   +-- model
-¦   ¦   +-- repository
-¦   ¦   +-- security
-¦   ¦   +-- service
-¦   +-- Dockerfile
+|   +-- src/main/java/com/epcr/api
+|   +-- Dockerfile
 +-- frontend
-¦   +-- src
-¦   ¦   +-- components
-¦   ¦   +-- pages
-¦   ¦   +-- api.js
-¦   ¦   +-- App.jsx
-¦   ¦   +-- styles.css
-¦   +-- Dockerfile
+|   +-- src
+|   |   +-- components
+|   |   +-- pages
+|   |   +-- api.js
+|   |   +-- App.jsx
+|   |   +-- styles.css
+|   +-- Dockerfile
 +-- docker-compose.yml
 +-- README.md
 ```
